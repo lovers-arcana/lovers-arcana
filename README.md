@@ -8,4 +8,9 @@ hi!
 
   </p>
 
-<a href="https://loversnominee.straw.page">here!</a>
+  <p align=“center”>
+
+nominate yourself <a href="https://loversnominee.straw.page">here!</a>
+
+</p>
+
