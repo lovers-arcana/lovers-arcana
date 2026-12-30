@@ -11,3 +11,5 @@ hi!
 
 
 nominate yourself <a href="https://loversnominee.straw.page">here!</a>
+
+im working on the layout ok
