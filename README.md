@@ -1,6 +1,6 @@
 <p align="center"
 
-nominate <a href=“https://loversnominee.atabook.org/“>here!</a>
+nominate <a href=“https://loversnominee.atabook.org“>here!</a>
 
 <p align="center"
 
