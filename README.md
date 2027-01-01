@@ -6,16 +6,13 @@ nominate <a href="https://loversnominee.atabook.org">here!</a>
 
   </p>
 
-  
 <p align="center"
-
 
 working on the layout ok?
 
 <p align="center"
 
   </p>
-
 
   persona 3
 
@@ -26,13 +23,3 @@ working on the layout ok?
 
 <a href="https://github.com/burnyourdread">burnyourdread</a> is kotone shiomi!
 
-persona 4
-
-
-...
-
-
-persona 5
-
-
-...
