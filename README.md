@@ -16,6 +16,11 @@ working on the layout ok?
 
   </p>
 
+
+  persona 3
+
+
 <a href="https://github.com/wireveil">wireveil</a> is makoto yuki!
 
 <a href="https://github.com/silencedlove">silencedlove</a> is ryoji mochizuki!
+
