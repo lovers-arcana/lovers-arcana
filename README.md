@@ -2,7 +2,7 @@
 
 
 
-nominate yourself <a "https://loversnominee.atabook.org/“>here!</a>
+nominate yourself <a href="https://loversnominee.atabook.org/“>here!</a>
 
 <p align="center"
 
