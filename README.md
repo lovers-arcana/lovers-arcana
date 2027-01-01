@@ -1,8 +1,6 @@
 <p align="center"
 
-
-
-nominate yourself or another <a href=“https://loversnominee.atabook.org/“>here!</a>
+nominate <a href=“https://loversnominee.atabook.org/“>here!</a>
 
 <p align="center"
 
