@@ -15,3 +15,7 @@ working on the layout ok?
 <p align="center"
 
   </p>
+
+<a href="https://github.com/wireveil">wireveil</a> is makoto yuki!
+
+<a href="https://github.com/silencedlove">silencedlove</a> is ryoji mochizuki!
