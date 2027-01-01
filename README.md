@@ -1,7 +1,7 @@
 <p align="center"
   
 
-<a href=“https://loversnominee.atabook.org/“>/a<
+<a href=“https://loversnominee.atabook.org/“</a>
 
 
 <p align="center"
