@@ -8,7 +8,7 @@ nominate <a href="https://loversnominee.atabook.org">here!</a>
 
 <p align="center"
 
-hi! noticing now that i should clear this up. this nominations account is only for persona related nominations i am very very sorry to some who have tried nominating that were non persona please forgive me... i hope this helps
+hi! noticing this now and how i need to clear this up. this account is only for persona related nominations. please forgive me and i hope this helps
 
 <p align="center"
 
